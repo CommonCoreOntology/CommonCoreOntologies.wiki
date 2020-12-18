@@ -1,6 +1,6 @@
 This page is a working document for the InterNational Committee for Information Technology Standards (INCITS) Ad Hoc Mid-Level Ontology (MLO) Working Group. The purpose is to provide a list of desiderata for evaluating and/or maintaining the quality of a mid-level ontology. 
 
-NB: This list is not intended to be exhaustive. The numerical ordering of the items is solely for the purpose of ease of reference in the discussion. If you have suggestions for additional items or want to discuss existing items, please use Issue #XXX.
+NB: This list is not intended to be exhaustive. The numerical ordering of the items is solely for the purpose of ease of reference in the discussion. If you have suggestions for additional items or want to discuss existing items, please use Issue #99 (https://github.com/CommonCoreOntology/CommonCoreOntologies/issues/99).
 
 ### Ontology Desiderata:
 1. **Deprecation Policy:** There should be a clearly stated deprecation policy. Rationale: this will enable independently-working developers to align data to a set of ontology URIs with confidence that the semantics of those URIs haven’t changed between versions.
