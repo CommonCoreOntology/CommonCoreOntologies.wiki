@@ -32,3 +32,10 @@
 9. 	**Spatial and Temporal Relations:** These should be reviewed to ensure they are complete and reflect their sources (Allen Interval and Region calculus). 
 
 --Neil Otte
+
+Update 18 December 2020:
+
+For a list of criteria for defining a mid-level ontology, see:
+https://github.com/CommonCoreOntology/CommonCoreOntologies/wiki/INCITS-MLO-WG:-Criteria-for-a-Mid-Level-Ontology
+For a list of desiderata for ontology design, see:
+https://github.com/CommonCoreOntology/CommonCoreOntologies/wiki/INCITS-MLO-WG:-Ontology-Best-Practices
