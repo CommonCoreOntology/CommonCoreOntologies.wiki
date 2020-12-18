@@ -1,6 +1,6 @@
 This is a working document for the InterNational Committee for Information Technology Standards (INCITS) Ad Hoc Mid-Level Ontology (MLO) Working Group. The goal is to establish a set of criteria and/or heuristics for defining what a mid-level ontology is. 
 
-NB: The numerical ordering of the criteria is solely for the purpose of ease of reference in the discussion. If you would like to suggest a criterion or want to discuss an existing criterion, please use Issue #XXX.
+NB: The numerical ordering of the criteria is solely for the purpose of ease of reference in the discussion. If you would like to suggest a criterion or want to discuss an existing criterion, please use Issue #98 (https://github.com/CommonCoreOntology/CommonCoreOntologies/issues/98).
 
 **A Mid-Level Ontology (MLO) is an ontology that:**
 1. is designed to extend a top-level ontology and be extended by multiple domain and/or application ontologies.
