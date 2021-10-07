@@ -14,7 +14,7 @@ This initial revision results in the redefining of most of the definitions for t
 
 Proposed changes are available in branch `stasis-change` and can be compared to the current release [here](https://github.com/CommonCoreOntology/CommonCoreOntologies/compare/stasis-change)
 
-# Complete list of Additons and Deletions
+# Complete list of Additions and Deletions
 
 
 ### [Change](http://www.ontologyrepository.com/CommonCoreOntologies/Change)
