@@ -1,5 +1,5 @@
 # Review of material entity
-This is a work in progress, based on a subset of the material entity terms.
+This is a work in progress, based on a subset of the material entity terms. **Please feel free to add comments inline, prefaced with your github handle.**
 
 ## Summary
 
