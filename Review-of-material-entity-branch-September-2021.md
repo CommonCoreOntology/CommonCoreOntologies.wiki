@@ -115,10 +115,34 @@ specified output. Alternatively the constructed part could be related to an Obje
 Is a shoreline a hydrographic, a physiographic feature, or both.
 I think in any case, should the foundry come to be, environental feature would be delegated to the NGA.
 
-#### Radio Communication Instrument
+#### Overlap of Communication Instrument, Communication System, Telecommunication Infrastructure
 
-Seems to be a subclass of telecommunication instrument, but isn't asserted as such.
-Isn't a radio transceiver a telecommunication instrument, going by the definitions?
+Both Radio Communication Instrument and Telecommunication Endpoint Seems to be a subclass of telecommunication instrument, but isn't asserted as such. Isn't a radio transceiver a telecommunication instrument, going by the definitions?
+
+Telecommunication endpoint:
+A Telecommunication Network Node that connects a Telecommunication Terminal to a Telecommunication Network.
+
+Telecommunication Network Node: A Telecommunication Infrastructure Artifact that consists of a connection point, redistribution point, or endpoint that is designed to be part of a Telecommunication Network and can be either active or passive.
+
+Telecommunication Infrastructure Artifact: An Infrastructure [artifact] that is designed to support the use of Telecommunication Instruments to communicate.
+
+Infrastructure Artifact: An Artifact that bears an Infrastructure Role.
+
+Infrastructure Role: A Role that inheres in facilities and systems in virtue of their being necessary for the economy of a geopolitical region to function. (note spelling error in original definition "virture").
+
+_Compare_
+
+Telecommunication Instrument: A Communication Instrument that is designed for use by some Agent in some Act of Communication where the recipient of that communication is potentially a significant distance away from the Agent.
+
+Communication Instrument: An Artifact that is designed to facilitate communication between at least two entities.
+
+Checking: 
+- It does seem that an endpoint is designed to facilitate communication between at least two entities. (As an aside, is there anything that is designed to facilitate communication between one entity? If not, then the "between at least two entities" is superfluous.)
+- It does seem that an endpoint is an artifact that is designed for use by some Agent in some Act of Communication where the recipient of that communication is potentially a significant distance away from the Agent.
+
+I speculated that maybe the difference is that Communication Instrument can't have an infrastructure role, because it isn't a facility or system. But then, neither would it seem that a Telecommunications Switching Node is a facility or system. But maybe it is, with Node being a term of are that denotes a facility. If that's the case then it needs more definitional support as Node doesn't obviously connote a facility.
+
+I think this area needs a combination of some additional work on the definitions and then have the result untangled by using functions and roles to define the terms.
 
 #### Telephone, Communication instrument 
 
