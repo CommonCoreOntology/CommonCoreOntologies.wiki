@@ -26,6 +26,15 @@ Rule 1) If a term is used (and needed) in two or more significant extensions, it
 
 Rule 2) If Rule 1 causes an MLO is too big (or projected to get too big), terms used mostly in one domain may be moved down to that extension, and other extensions will then need to refer to that term in the other extension.” 
 ***
+Definitions (from  Information technology – Top-level ontologies (TLO) -  Part 1: Requirements (ISO/IEC DIS 21838-1))​
+
+3.1 entity/object – anything perceivable or conceivable​
+3.2 class – general entity​
+3.3 particular – individual entity​
+3.5 expression – word or group of words or corresponding symbols that can be used in making an assertion​
+3.7 term –expression(3.5) that refers to some class (3.2) or to some particular (3.3)​
+
+***
 What does it mean that “a term is **used** (and needed) in two or more significant extensions”? 
 
 Example term: ‘Button’ (qua item of apparel) 
