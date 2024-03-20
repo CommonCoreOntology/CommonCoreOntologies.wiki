@@ -46,11 +46,11 @@ One-to-one:
 - http://purl.obolibrary.org/obo/RO_0010002 [is carrier of] > http://purl.obolibrary.org/obo/BFO_0000101 [is carrier of]
 
 CCO Properties that are replaced:
-- http://www.ontologyrepository.com/CommonCoreOntologies/occurs_on > http://purl.obolibrary.org/obo/BFO_0000199 [occupies temporal region]
-- http://www.ontologyrepository.com/CommonCoreOntologies/is_starting_instant_of > http://purl.obolibrary.org/obo/BFO_0000221 [first instant of]
-- http://www.ontologyrepository.com/CommonCoreOntologies/has_starting_instant > http://purl.obolibrary.org/obo/BFO_0000222 [has first instant]
-- http://www.ontologyrepository.com/CommonCoreOntologies/is_ending_instant_of >	http://purl.obolibrary.org/obo/BFO_0000223 [last instant of]
-- http://www.ontologyrepository.com/CommonCoreOntologies/has_ending_instant > http://purl.obolibrary.org/obo/BFO_0000224 [has last instant]
+- http://www.ontologyrepository.com/CommonCoreOntologies/occurs_on [occurs on] > http://purl.obolibrary.org/obo/BFO_0000199 [occupies temporal region]
+- http://www.ontologyrepository.com/CommonCoreOntologies/is_starting_instant_of [is starting instant of] > http://purl.obolibrary.org/obo/BFO_0000221 [first instant of]
+- http://www.ontologyrepository.com/CommonCoreOntologies/has_starting_instant [has starting instant] > http://purl.obolibrary.org/obo/BFO_0000222 [has first instant]
+- http://www.ontologyrepository.com/CommonCoreOntologies/is_ending_instant_of [is ending instant of] >	http://purl.obolibrary.org/obo/BFO_0000223 [last instant of]
+- http://www.ontologyrepository.com/CommonCoreOntologies/has_ending_instant [has ending instant] > http://purl.obolibrary.org/obo/BFO_0000224 [has last instant]
 
 Many to one:
 - http://purl.obolibrary.org/obo/RO_0000079 [function of] > http://purl.obolibrary.org/obo/BFO_0000197 [inheres in]
