@@ -74,4 +74,4 @@ For the direct replacements, either one-to-one or many-to-one, a [mapping file](
 
 `robot rename --input [path to file] --mappings ro-ero-to-bfo2020.csv --allow-missing-entities true --allow-duplicates true --output [output file name]`
 
-For the conditional replacements, depending on the size and format of the files you need to work with, a manual process may be easier than attempting to automate with SPARQL updates or a custom routine. Also note that the `rename` command does not delete property declarations, thus some manual editing or SPARQL may be needed to clean up after the mapping process. Please contact [Mark Jensen](mailto:mark.jensen@cubrc.org) for assistance.
+For the conditional replacements, depending on the size and format of the files you need to work with, a manual process may be easier than attempting to automate with SPARQL updates or a custom routine. Also note that the `rename` command does not delete property declarations, thus some manual editing or SPARQL may be needed to clean up after the mapping process. Please contact [Alexander Cox](mailto:alexander.cox@cubrc.org) or [Mark Jensen](mailto:mpjens@gmail.com) for assistance.
