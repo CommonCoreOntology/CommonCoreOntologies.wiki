@@ -16,20 +16,29 @@ This document outlines the proposed revisions to the existing Best Practices doc
 
 [Link to Current Document](https://www.nist.gov/system/files/documents/2021/10/14/nist-ai-rfi-cubrc_inc_002.pdf)
 
+## Proposed Change
 
-**Reason for Change:**
+**Original Text**
 
-Briefly explain why this change is proposed.
+"This principle does not prohibit the use of subclass or equivalent class axioms whereby a class is defined to be a subclass or equivalent class of an anonymous class. The OWL language provides the means to express facts about entities using relations to other entities. For example, a fact such as “Automobile has_part some Engine” uses the has_part relation to relate each automobile to at least one engine. The semantics of this fact is that Automobile has been made a subclass of the anonymous class “thing having at least one engine as part”. The class is anonymous because it is not part of the asserted taxonomy. The set of subclass and equivalent class axioms forms the inferred taxonomy of an ontology. In this inferred taxonomy classes previously anonymous become explicit and the principle of single inheritance is no longer in force. For further details see: (Smith & Ceusters, 2010)"
 
-## Discussion
+**User and Documentation**
 
-### Feedback and Comments
+Chris Mungall [Issue 24](https://github.com/CommonCoreOntology/CommonCoreOntologies/issues/24)
 
-- **Commenter Name (Date):** Comment or feedback regarding the proposed revisions.
+**Discussion** 
 
-### Discussion Points
+This is a little confusing as it confuses assertion with namedClass v classExpression distinction.
 
-- **Issue n:** Description of the issue or discussion point.
+If I assert "car SubClassOf has_part some engine" it's still an assertion, not inferred.
+
+I think what you want to say is:
+
+1. Ontology editors should only assert one named superclass
+2. The inferred/released edition of the ontology may have multiple direct inferred superclasses. This will be especially common with compositional classes which form a lattice/polyhierarchy on reasoning
+
+Note that I think 1 is a good engineering rule of thumb but would not elevate to a principle.
+
 
 ## Approval Process
 
