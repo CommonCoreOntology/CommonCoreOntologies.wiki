@@ -1,5 +1,3 @@
-# Revision of Best Practices for Common Core Ontologies (CCO)
-
 ## Overview
 
 This document outlines the proposed revisions to the existing Best Practices document for the Common Core Ontologies (CCO). The purpose is to keep the practices current and effective for ontology development and application.
