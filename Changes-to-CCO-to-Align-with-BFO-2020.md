@@ -70,7 +70,7 @@ http://purl.obolibrary.org/obo/BFO_0000176 [continuant part of] **OR** http://pu
 http://purl.obolibrary.org/obo/BFO_0000178 [has continuant part] **OR** http://purl.obolibrary.org/obo/BFO_0000117 [has occurrent part]
 
 ### Mappings:
-For the direct replacements, either one-to-one or many-to-one, a [mapping file](https://github.com/CommonCoreOntology/CommonCoreOntologies/blob/master/documentation/ro-ero-to-bfo2020.csv) can be used with a [ROBOT](http://robot.obolibrary.org/rename) command:  
+For the direct replacements, either one-to-one or many-to-one, a [mapping file](https://github.com/CommonCoreOntology/CommonCoreOntologies/blob/develop/documentation/archive/legacy-documentation/ro-ero-to-bfo2020.csv) can be used with a [ROBOT](http://robot.obolibrary.org/rename) command:  
 
 `robot rename --input [path to file] --mappings ro-ero-to-bfo2020.csv --allow-missing-entities true --allow-duplicates true --output [output file name]`
 
