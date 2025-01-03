@@ -6,31 +6,32 @@ The purpose of this wiki is to document the changes made to CCO between v1.4 and
 
 
 
-Most of the properties CCO imported from RO are replaced by BFO ones. There are 5 cases. Two do not require mapping. 
-1. No mapping:
-- The RO term has no equivalent in BFO and is effectively deleted from CCO. E.g, obo:RO_0002000 [2D boundary of] currently has no equivalent property in BFO.
-- Same IRI, different metadata, thus no changes to CCO. E.g., obo:BFO_0000054 [realized in] > obo:BFO_0000054 [has realization].
-2. Mapping required:
-- Direct one-to-one mapping. E.g., obo:RO_0000057 > obo:BFO_0000057 [has participant]. This includes 5 properties form CCO that are replaced by ones from BFO.
-- Many-to-one, a specific property is replaced by a more general one. E.g., obo:RO_0000079 [function of] > obo:BFO_0000197 [inheres in]
-- Conditional replacement. Two properties, obo:BFO_0000050 [part of] and obo:BFO_0000051 [has part], map to either occurrent- or continuant-specific versions of those properties in BFO2020.
+Most of the properties CCO imported from RO are replaced by BFO ones. There are five variations in total, two do not require mapping. 
+#### No mapping required:
+1. The RO term has no equivalent in BFO and is effectively deleted from CCO. E.g, obo:RO_0002000 [2D boundary of] currently has no equivalent property in BFO.
+2. Same IRI, different metadata, thus no changes to CCO. E.g., obo:BFO_0000054 [realized in] > obo:BFO_0000054 [has realization].  
+#### Mapping required:
+3. Direct one-to-one mapping. E.g., obo:RO_0000057 > obo:BFO_0000057 [has participant]. This includes five properties from CCO that are replaced by ones from BFO.
+4. Many-to-one, a specific property is replaced by a more general one. E.g., obo:RO_0000079 [function of] > obo:BFO_0000197 [inheres in]
+5. Conditional replacement. Two properties, obo:BFO_0000050 [part of] and obo:BFO_0000051 [has part], map to either occurrent- or continuant-specific versions of those properties in BFO2020.
 
 ### Details
-For case #1, IRIs that do not need to be replaced:
+IRIs that do not need to be replaced:  
+##### 1. No longer available in CCO
 - http://purl.obolibrary.org/obo/RO_0001000 [derives from] > NA
 - http://purl.obolibrary.org/obo/RO_0001001 [derives into] > NA
 - http://purl.obolibrary.org/obo/RO_0001018 [contained in] > NA
 - http://purl.obolibrary.org/obo/RO_0001019 [contains] > NA
 - http://purl.obolibrary.org/obo/RO_0002000 [2D boundary of] > NA
 - http://purl.obolibrary.org/obo/RO_0002002 [has 2D boundary] > NA
+##### 2. Same IRI 
 - http://purl.obolibrary.org/obo/BFO_0000054 [realized in] > http://purl.obolibrary.org/obo/BFO_0000054 [has realization]
 - http://purl.obolibrary.org/obo/BFO_0000055 [realizes] > http://purl.obolibrary.org/obo/BFO_0000055 [realizes]
 - http://purl.obolibrary.org/obo/BFO_0000066 [occurs in] > http://purl.obolibrary.org/obo/BFO_0000066 [occurs in]
 
-For case #2, IRIs that need to replaced:
+IRIs that need to replaced: 
 
-One-to-one:
-
+##### 3. One-to-one
 - http://purl.obolibrary.org/obo/RO_0000052 [inheres in] > http://purl.obolibrary.org/obo/BFO_0000197 [inheres in]
 - http://purl.obolibrary.org/obo/RO_0000053 [bearer of] > http://purl.obolibrary.org/obo/BFO_0000196 [bearer of]
 - http://purl.obolibrary.org/obo/RO_0000056 [participates in] >	http://purl.obolibrary.org/obo/BFO_0000056 [participates in]
@@ -45,14 +46,14 @@ One-to-one:
 - http://purl.obolibrary.org/obo/RO_0010001 [generically depends on] > http://purl.obolibrary.org/obo/BFO_0000084 [generically depends on]
 - http://purl.obolibrary.org/obo/RO_0010002 [is carrier of] > http://purl.obolibrary.org/obo/BFO_0000101 [is carrier of]
 
-CCO Properties that are replaced:
+###### CCO properties replaced by BFO2020 ones:
 - http://www.ontologyrepository.com/CommonCoreOntologies/occurs_on [occurs on] > http://purl.obolibrary.org/obo/BFO_0000199 [occupies temporal region]
 - http://www.ontologyrepository.com/CommonCoreOntologies/is_starting_instant_of [is starting instant of] > http://purl.obolibrary.org/obo/BFO_0000221 [first instant of]
 - http://www.ontologyrepository.com/CommonCoreOntologies/has_starting_instant [has starting instant] > http://purl.obolibrary.org/obo/BFO_0000222 [has first instant]
 - http://www.ontologyrepository.com/CommonCoreOntologies/is_ending_instant_of [is ending instant of] >	http://purl.obolibrary.org/obo/BFO_0000223 [last instant of]
 - http://www.ontologyrepository.com/CommonCoreOntologies/has_ending_instant [has ending instant] > http://purl.obolibrary.org/obo/BFO_0000224 [has last instant]
 
-Many to one:
+##### 4. Many to one:
 - http://purl.obolibrary.org/obo/RO_0000079 [function of] > http://purl.obolibrary.org/obo/BFO_0000197 [inheres in]
 - http://purl.obolibrary.org/obo/RO_0000080 [quality of] > http://purl.obolibrary.org/obo/BFO_0000197 [inheres in]
 - http://purl.obolibrary.org/obo/RO_0000081 [role of] > http://purl.obolibrary.org/obo/BFO_0000197 [inheres in]
@@ -63,7 +64,7 @@ Many to one:
 - http://purl.obolibrary.org/obo/RO_0000091 [has disposition] > http://purl.obolibrary.org/obo/BFO_0000196 [bearer of]
 
 
-Conditional:
+##### 5. Conditional:
 - http://purl.obolibrary.org/obo/BFO_0000050 [part of] >  
 http://purl.obolibrary.org/obo/BFO_0000176 [continuant part of] **OR** http://purl.obolibrary.org/obo/BFO_0000132 [occurrent part of]
 - http://purl.obolibrary.org/obo/BFO_0000051 [has part] >  
